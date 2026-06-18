@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next"
 
+export const dynamic = "force-static"
+
 const BASE_URL = "https://netinyourarea.github.io/TBM"
 
 export default function sitemap(): MetadataRoute.Sitemap {
