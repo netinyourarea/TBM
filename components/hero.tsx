@@ -46,14 +46,14 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 flex flex-col gap-4"
+          className="absolute bottom-20 left-1/2 -translate-x-1/2 md:bottom-auto md:top-1/2 md:-translate-y-1/2 z-20 flex flex-col gap-4 items-center w-max"
         >
           <motion.a
             href="/services"
             data-cursor-hover
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="relative hidden md:flex items-center justify-center text-center px-8 py-4 border border-white/20 rounded-full font-mono text-sm tracking-widest uppercase bg-white text-black hover:bg-white/90 transition-colors duration-500"
+            className="relative flex items-center justify-center text-center px-8 py-4 border border-white/20 rounded-full font-mono text-sm tracking-widest uppercase bg-white text-black hover:bg-white/90 transition-colors duration-500"
           >
             EXPLORE SERVICES
             <span className="absolute -top-1 -right-1 w-2 h-2 bg-[#2563eb] rounded-full animate-pulse" />
