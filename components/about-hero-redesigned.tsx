@@ -60,8 +60,11 @@ export function AboutHeroRedesigned() {
             <div className="absolute top-0 right-0 w-[75%] h-[72%] rounded-2xl overflow-hidden">
               <img
                 src="/about-hero.png"
-                alt="Total Business Management team"
+                alt="Total Business Management leadership team at Irving Texas headquarters"
                 className="w-full h-full object-cover"
+                width={800}
+                height={580}
+                fetchPriority="high"
               />
               <div className="absolute inset-0 bg-gradient-to-br from-transparent to-[#050505]/40" />
             </div>
@@ -70,8 +73,11 @@ export function AboutHeroRedesigned() {
             <div className="absolute bottom-0 left-0 w-[60%] h-[50%] rounded-2xl overflow-hidden border border-white/8">
               <img
                 src="/team-culture.png"
-                alt="Total Business Management culture"
+                alt="Total Business Management team culture and work environment"
                 className="w-full h-full object-cover"
+                width={480}
+                height={320}
+                loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#050505]/60 to-transparent" />
             </div>

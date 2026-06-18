@@ -30,7 +30,7 @@ export function Hero() {
           transition={{ duration: 1, delay: 0.2, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
           <p className="font-mono text-xs tracking-[0.3em] text-muted-foreground mb-2">01 — CUSTOMER EXPERIENCE</p>
-          <h2 className="font-sans text-4xl md:text-6xl lg:text-7xl font-light tracking-tight text-balance">
+          <h1 className="font-sans text-4xl md:text-6xl lg:text-7xl font-light tracking-tight text-balance">
             THE NEW
             <br />
             STANDARD
@@ -38,7 +38,7 @@ export function Hero() {
             IN SUPPORT
             <br />
             <span className="italic">ANALYSIS</span>
-          </h2>
+          </h1>
         </motion.div>
 
         {/* Center Buttons */}
@@ -76,7 +76,7 @@ export function Hero() {
           transition={{ duration: 1, delay: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
           className="self-end text-right max-w-md"
         >
-          <h2 className="font-sans text-3xl md:text-5xl lg:text-6xl font-light tracking-tight text-balance mb-4">
+          <h2 className="font-sans text-3xl md:text-5xl lg:text-6xl font-light tracking-tight text-balance mb-4" aria-label="24/7 Customer Support Solutions">
             24/7 CUSTOMER
             <br />
             SUPPORT

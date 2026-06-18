@@ -140,7 +140,7 @@ export function ImpactRedesigned() {
       >
         {/* Image card */}
         <div className="relative h-52 md:h-64 rounded-2xl overflow-hidden">
-          <img src="/impact-growth.png" alt="Total Business Management growth" className="w-full h-full object-cover" />
+          <img src="/impact-growth.png" alt="Total Business Management business growth chart showing 8 years of expansion" className="w-full h-full object-cover" width={600} height={256} loading="lazy" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#050505]/70 via-[#050505]/30 to-transparent" />
           <div className="absolute bottom-5 left-5">
             <p className="font-mono text-[9px] tracking-[0.3em] text-white/50 uppercase mb-1">Est. 2016</p>

@@ -24,6 +24,14 @@ export function Navbar() {
 
   return (
     <>
+      {/* Skip to main content for accessibility */}
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-[#2563eb] focus:text-white focus:rounded-full focus:font-mono focus:text-xs focus:tracking-widest"
+      >
+        SKIP TO MAIN CONTENT
+      </a>
+
       <div className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${isScrolled ? "px-4 pt-4 md:px-8 md:pt-5" : ""}`}>
         <motion.header
           initial={{ y: -100, opacity: 0 }}
@@ -35,11 +43,11 @@ export function Navbar() {
               : "bg-transparent"
           }`}
         >
-          <nav className={`flex items-center justify-between transition-all duration-500 ${
+          <nav aria-label="Main navigation" className={`flex items-center justify-between transition-all duration-500 ${
             isScrolled ? "px-5 py-3 md:px-7 md:py-3.5" : "px-6 py-5 md:px-12 md:py-6"
           }`}>
             {/* Logo */}
-            <a href="/" className="group hover:opacity-80 transition-opacity duration-300 flex items-center gap-2">
+            <a href="/" aria-label="Total Business Management - Home" className="group hover:opacity-80 transition-opacity duration-300 flex items-center gap-2">
               <motion.div
                 className="w-0.5 bg-[#2563eb] rounded-full transition-all duration-500"
                 animate={{ height: isScrolled ? 24 : 32 }}
@@ -53,7 +61,7 @@ export function Navbar() {
             </a>
 
             {/* Desktop Navigation */}
-            <ul className="hidden md:flex items-center gap-6 lg:gap-8">
+            <ul className="hidden md:flex items-center gap-6 lg:gap-8" role="list">
               {navLinks.map((link, index) => (
                 <li key={link.label}>
                   <a
@@ -92,7 +100,9 @@ export function Navbar() {
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className="md:hidden w-8 h-8 flex flex-col items-center justify-center gap-1.5"
-              aria-label="Toggle menu"
+              aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+              aria-expanded={isMenuOpen}
+              aria-controls="mobile-menu"
             >
               <motion.span animate={isMenuOpen ? { rotate: 45, y: 5 } : { rotate: 0, y: 0 }} className="w-5 h-px bg-white origin-center" />
               <motion.span animate={isMenuOpen ? { opacity: 0, x: -10 } : { opacity: 1, x: 0 }} className="w-5 h-px bg-white" />
@@ -110,6 +120,9 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+            id="mobile-menu"
+            role="dialog"
+            aria-label="Navigation menu"
             className="fixed inset-0 z-40 bg-[#050505]/98 backdrop-blur-xl md:hidden"
           >
             <button
